@@ -1,0 +1,384 @@
+<!DOCTYPE html> 
+<html lang ="en">
+    <head>
+        <meta charset="UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1"> 
+        <title>StyleGuide_Portfolio</title> 
+        <link rel="stylesheet" href="styles.css"> 
+        <link rel="stylesheet" href="layout.css"> 
+       
+        
+        <!--connect google fonts-->
+        <!--
+        Fonts used:
+         Parisienne – Google Fonts: https://fonts.google.com/specimen/Parisienne?categoryFilters=Feeling:%2FExpressive%2FArtistic&preview.script=Latn
+         Red Hat Text – Google Fonts: https://fonts.google.com/specimen/Red+Hat+Text?categoryFilters=Feeling:%2FExpressive%2FCalm&preview.script=Latn
+         Playfair Display – Google Fonts: https://fonts.google.com/specimen/Playfair+Display?categoryFilters=Feeling:%2FExpressive%2FBusiness
+        -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;500;700&family=Playfair+Display:wght@400;600;700&family=Parisienne&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <!--Top Navigation Bar-->
+        <header class="navbar"> 
+            <div class="topbar-inner"> 
+                <h1> Style Guide: Portfolio</h1> 
+
+                <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="styleguide.html">Style Guide</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+            </div>
+        </header>
+        
+        <!-- INTERACTIVE ELEMENTS-->
+        <section id="interactive">
+            <h2>Interactive Elements</h2>
+
+            <!-- IN-TEXT LINK -->
+            <section class="element">
+                <h3>In-text link</h3>
+
+                <h4>CSS Selector:</h4> 
+                <p>.intext-link</p>
+
+                <h4>Sample Code:</h4>
+                <code>
+                     &lt;a href="contact.html" class="intext-link"&gt;Contact Me&lt;/a&gt;
+                </code>
+
+                <h4>Rendered Element:</h4>
+                <p>
+                    To hire me 
+                    <a href="contact.html" class="intext-link">Contact Me</a>. 
+                </p>
+            </section>
+
+            <!-- NAVIGATION LINK-->
+            <section class="element">
+                <h3>Navigation Link</h3>
+
+                <h4>CSS Selector:</h4>
+                <p>.button</p>
+
+                <h4>Sample Code:</h4>
+                <code>
+                    &lt;a class="button" href="projects.html"&gt; Projects&lt;/a&gt;
+                </code>
+
+                <h4>Rendered Element:</h4>
+                <a class="button" href="projects.html">Projects</a> 
+            </section>
+
+            <!-- TEXT INPUT -->
+            <section class="element">
+                <h3>Text Input</h3>
+
+                <h4>CSS Selector:</h4>
+                <p> #inquiry</p>
+
+                <h4>Sample Code:</h4>
+                <code>
+                    &lt;label for="Inquiry"&gt;Inquiry:&lt;/label&gt; <br>
+                    &lt;input type="text" id="inquiry" name="Inquiry"&gt; <br>
+                </code>
+
+                <h4>Rendered Element:</h4>
+                <label for="inquiry">Inquiry:</label>
+                <input type="text" id="inquiry" name="Inquiry"> 
+            </section>
+
+            <!--RADIO BUTTON-->
+            <section class="element">
+                <h3>Radio Button</h3>
+
+                <h4>CSS Selector:</h4>
+                <p> #button-radio</p>
+
+                <h4>Sample Code:</h4>
+                <code>
+                    &lt;input type="radio" id="project-one" class="button-radio" name="project" value="one"&gt; <br>
+                    &lt;label for="project-one">Project One&lt;/label&gt; <br>
+                    &lt;input type="radio" id="project-two" class="button-radio" name="project" value="two"&gt; <br>
+                    &lt;label for="project-two">Project Two&lt;/label&gt; <br>
+                    
+                </code>
+
+                <h4>Rendered Element:</h4> 
+                <input type="radio" id="project-one" class="button-radio" name="project" value="one">
+                <label for="project-one">Project One</label>
+                <input type="radio" id="project-two" class="button-radio" name="project" value="two">
+                <label for="project-two"> Project Two</label>
+            </section>
+
+            <!-- IMAGE AS LINK-->
+            <section class="element">
+                <h3>Image as Link</h3>
+
+                <h4>CSS Selector:</h4>
+                <p> img  or .img-link</p>
+
+                <h4>Sample Code:</h4>
+                <code>
+                    &lt;a href="contact.html"&gt;<br>
+                        &lt;img class="img-link" src="img/Me.png" alt="My Portrait"&gt;<br>
+                    &lt;/a&gt;<br>
+                   
+                </code>
+
+                <h4>Rendered Element:</h4> 
+                <a href="contact.html">
+                    <img  class="img-link" src="img/Me.jpg" alt="My Portrait"> 
+                </a>
+            </section>
+        </section>
+
+        <!-- TEXT STYLING-->
+        <section id="text">
+            <h2>Text Styling</h2>
+
+            <section class="element">
+                <h3>Headings</h3>
+
+                <h4>CSS Selector:</h4>
+                <p> 
+                    h1 <br>
+                    h2 <br>
+                    h3 <br>
+                    h4 <br>
+                </p>
+
+                <h4>Sample Code:</h4>
+                <code>
+                    &lt;h1&gt;Header1: Portfolio&lt;/h1&gt; <br>
+                    &lt;h2&gt;Header2: Who Am I?&lt;/h2&gt; <br>
+                    &lt;h3&gt;Header3: Projects &lt;/h3&gt; <br>
+                    &lt;h4&gt;Header4: Contact Me&lt;/h4&gt; <br>
+                </code>
+
+                <h4> Rendered Element:</h4> 
+                <h1>Header1: Portfolio</h1> 
+                <h2>Header2: Who Am I?</h2>
+                <h3>Header3: Projects</h3> 
+                <h4>Header4: Contact Me</h4> 
+
+
+            </section>
+
+            <!-- Paragraphs-->
+            <section class="element">
+                <h3>Paragraphs</h3>
+
+                <h4>CSS Selector:</h4>
+                <p> p </p>
+
+                <h4>Sample Code:</h4>
+                <code>
+                    &lt;p&gt; Hello there! This is Hind Hammad. I’m currently a Bachelor of Science student
+                    in Interactive Arts and Technology at Simon Fraser University. I’m passionate 
+                    about UX/UI design, game design, and building web and mobile experiences. 
+                    I’m a very creative and detail oriented person, and I enjoy taking the time 
+                    to understand problems and create thoughtful, user friendly solutions. I like
+                    exploring new ideas, learning from each project, and continuously improving my
+                    skills. I’m always excited to grow, take on new challenges, and create 
+                    experiences that people enjoy using. &lt;/p&gt;
+                </code>
+
+                <h4>Rendered Element:</h4> 
+                <p> Hello there! This is Hind Hammad. I’m currently a Bachelor of Science student
+                    in Interactive Arts and Technology at Simon Fraser University. I’m passionate 
+                    about UX/UI design, game design, and building web and mobile experiences. 
+                    I’m a very creative and detail oriented person, and I enjoy taking the time 
+                    to understand problems and create thoughtful, user friendly solutions. I like
+                    exploring new ideas, learning from each project, and continuously improving my
+                    skills. I’m always excited to grow, take on new challenges, and create 
+                    experiences that people enjoy using.</p>
+            </section>
+
+            <!-- NUMBERED LIST-->
+            <section class="element">
+                <h3>Numbered List</h3>
+
+                <h4>CSS Selector:</h4>
+                <p>
+                    ol <br>
+                    li
+                </p>
+
+                <h4>Sample Code:</h4>
+                <code>
+                    &lt;ol&gt; <br>
+                        &lt;li&gt;UX/UI Design &lt;/li&gt; <br>
+                        &lt;li&gt;Web Development &lt;/li&gt; <br>
+                        &lt;li&gt;Mobile App Design &lt;/li&gt; <br>
+                        &lt;li&gt;Wireframing & Prototyping &lt;/li&gt; <br>
+                        &lt;li&gt;3D modeling &lt;/li&gt; <br>
+                    &lt;/ol&gt; <br>
+                </code>
+
+                <h4>Rendered element:</h4>
+                <ol> 
+                    <li>UX/UI Design</li>
+                    <li>Web Development</li>
+                    <li>Mobile App Design</li>
+                    <li>Wireframing & Prototyping</li>
+                    <li>3D modeling</li>
+                </ol>
+            </section>
+        </section>
+
+        <!-- COMBINED ELEMENTS-->
+        <section id="combined">
+            <h2>Combined Elements</h2>
+
+            <!--MAIN NAVIGATION-->
+            <section class="element">
+                <h3>Main Navigation</h3>
+
+                <h4>CSS Selector:</h4>
+                <p>
+                    .nav 
+                </p>
+
+                <h4>Sample Code:</h4>
+                <code>
+                    &lt;nav class="nav"&gt; <br><!--all will be styled into buttons--> 
+                        &lt;a href="index.html"&gt;Home&lt;/a&gt; <br>
+                        &lt;a href="projects.html"&gt;Projects&lt;/a&gt; <br>
+                        &lt;a href="contact.html"&gt;Contact Me&lt;/a&gt; <br>
+                    &lt;/nav> 
+                </code>
+
+                <h4>Rendered Element:</h4>
+                <nav class="nav "> 
+                    <a  href="index.html">Home</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="contact.html">Contact Me</a>
+                </nav>
+            </section>
+        </section>
+
+        <!-- BRAND COMPONENTS-->
+       <section id="components">
+            <h2>Brand Components</h2>
+
+            <section class="element">
+                <h3>Fonts</h3>
+                <p class="font-sample parisienne">Parisienne</p>
+                <p class="font-sample red-hat-text">Red Hat Text</p>
+                <p class="font-sample playfair-display">Playfair Display</p>
+
+                <h3>Font Usage</h3>
+                <p><strong>Parisienne:</strong> accent font for small decorative moments only</p>
+                <p><strong>Playfair Display:</strong> main heading font</p>
+                <p><strong>Red Hat Text:</strong> body text, navigation, and UI elements</p>
+            </section>
+
+            <section class="element">
+                <h3>Colour Palette</h3>
+                
+                <div class="color-item">
+                <div class="swatch beige"></div>
+                <h4>Beige</h4>
+                <p>#F5F1E9</p>
+                <p>Main background colour</p>
+                </div>
+
+                <div class="color-item">
+                <div class="swatch sage"></div>
+                <h4>Sage Green</h4>
+                <p>#A3B18A</p>
+                <p>Soft secondary colour</p>
+                </div>
+
+                <div class="color-item">
+                <div class="swatch forest"></div>
+                <h4>Forest Green</h4>
+                <p>#344E41</p>
+                <p>Primary accent and button colour</p>
+                </div>
+
+                <div class="color-item">
+                <div class="swatch cream"></div>
+                <h4>Soft Cream</h4>
+                <p>#FAF8F3</p>
+                <p>Card and section background</p>
+                </div>
+
+                <div class="color-item">
+                <div class="swatch text-main"></div>
+                <h4>Text Green</h4>
+                <p>#2F3A34</p>
+                <p>Main text colour</p>
+                </div>
+
+                <div class="color-item">
+                <div class="swatch text-soft"></div>
+                <h4>Muted Text</h4>
+                <p>#5F6E64</p>
+                <p>Secondary text colour</p>
+                </div>
+
+                <div class="color-item">
+                <div class="swatch border"></div>
+                <h4>Border Neutral</h4>
+                <p>#D8D2C7</p>
+                <p>Borders and dividers</p>
+                </div>
+            </section>
+
+            <section class="element imagery-grid">
+                <h3>Imagery and Art Direction</h3>
+                <img src="img/Me.jpg" alt="My Portrait">
+            </section>
+        </section>
+
+            
+
+        <section id="font">
+            <h2>Font Combinations</h2>
+            
+            <section class="element">
+                <h3>Hind Hammad</h3>
+                <h2 class="fc-heading">Biography</h2>
+                
+                <p class="fc-body">
+                    Hello there! This is Hind Hammad. I’m currently a Bachelor of Science student
+                    in Interactive Arts and Technology at Simon Fraser University. I’m passionate 
+                    about UX/UI design, game design, and building web and mobile experiences. 
+                    I’m a very creative and detail oriented person, and I enjoy taking the time 
+                    to understand problems and create thoughtful, user friendly solutions. I like
+                    exploring new ideas, learning from each project, and continuously improving my
+                    skills. I’m always excited to grow, take on new challenges, and create 
+                    experiences that people enjoy using.
+                </p>
+
+                <img class="img-link" src="img/Me.jpg" alt="My Portrait">
+
+                <div class="actions">
+                    <a class="button" href="projects.html">My Work</a>
+                </div>
+                <div class="actions">
+                    <a class="button" href="contact.html">Contact Me</a>
+                </div>
+            </section>
+        </section>
+
+        <section class="citation">
+            <h2>Citations & References</h2>
+            <h3>Fonts Used</h3>
+            <p> Google Fonts https://fonts.google.com/</p>
+
+            <h3>HTML & CSS References</h3>
+            <p>HTML &lt;input type="reset"&gt; https://www.w3schools.com/tags/att_input_type_reset.asp</p>
+            <p>HTML &lt;form&gt; name Attribute  https://www.w3schools.com/tags/att_form_name.asp</p>
+            <p>HTML Forms Tutorial (YouTube) https://www.youtube.com/watch?v=FoGDNx3INvU</p>
+            <p>HTML Tables https://www.w3schools.com/html/html_tables.asp</p>
+            <p>UTF Character References https://www.w3schools.com/charsets/ref_utf_arrows.asp</p>
+        </section>
+    </body>
+</html>

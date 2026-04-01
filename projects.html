@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Hind Hammad</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="layout.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;500;700&family=Playfair+Display:wght@400;600;700&family=Parisienne&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="topbar-inner">
+      <h1>Hind Hammad</h1>
+<nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="styleguide.html">Style Guide</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="projects-page">
+
+    <!-- INTRO -->
+    <section class="projects-hero">
+      <h2>Projects</h2>
+      <p>
+        Here is a selection of my work in web design, development, and interactive media.
+        Each project reflects my creative process, technical skills, and attention to user experience.
+      </p>
+    </section>
+
+    <!-- PROJECT CARDS -->
+    <section class="project-selection">
+      <div class="project-preview-card">
+        <div class="project-preview-image">
+          <img src="img/daycare-cover.jpg" alt="Preview of 5 Corners Daycare website">
+        </div>
+
+        <div class="project-preview-content">
+          <h3>5 Corners Daycare Website</h3>
+          <p>
+            A fully responsive website created for a real daycare business, focusing on friendly branding,
+            accessibility, and a polished experience across screen sizes.
+          </p>
+          <button class="button" type="button" onclick="openProject('daycare-project')">View Project</button>
+        </div>
+      </div>
+
+      <div class="project-preview-card">
+        <div class="project-preview-image">
+          <img src="img/pawventure-cover.jpg" alt="Preview of Pawventure project">
+        </div>
+
+        <div class="project-preview-content">
+          <h3>Pawventure</h3>
+          <p>
+            A digital game project exploring genre, structure, programming, and play through
+            interactive design and development.
+          </p>
+          <button class="button" type="button" onclick="openProject('pawventure-project')">View Project</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT DETAILS -->
+    <section class="project-details">
+
+      <!-- 5 CORNERS DAYCARE -->
+      <article id="daycare-project" class="project-case-study hidden-project">
+        <div class="case-study-header">
+          <h2>5 Corners Daycare Website</h2>
+          <p class="project-subheading">
+            IAT 339 – Web Design and Development<br>
+            Instructor: Helmine Serban
+          </p>
+        </div>
+
+        <div class="case-study-links">
+          <a class="intext-link" href="https://msagri05.github.io/p02-5Corners-Daycare-team01/" target="_blank">View Live Website</a>
+          <span> | </span>
+          <a class="intext-link" href="https://github.com/MSagri05/p02-5Corners-Daycare-team01" target="_blank">View GitHub Repository</a>
+        </div>
+
+        <section class="case-study-block">
+          <h3>Project Overview</h3>
+          <p>
+            This project was a full website created for my grandfather’s daycare, <strong>5 Corners Daycare</strong>.
+            It was especially meaningful to me because it was for a real family business, so I wanted the final result
+            to feel both professional and warm. The goal was to build a website that clearly presented important daycare
+            information while also reflecting the welcoming and playful nature of the space.
+          </p>
+          <p>
+            I worked on this project alongside my friend <strong>Manmeet Sagri</strong>, and we developed the website
+            using HTML and CSS. Throughout the project, we worked side by side on both the design and development,
+            applying what we learned in class while also looking at external sources to strengthen our implementation.
+          </p>
+        </section>
+
+        <section class="case-study-block">
+          <h3>My Role</h3>
+          <p>
+            I contributed to both the design direction and front-end development of the website. I first developed my own
+            style guide based on the daycare’s identity, and I helped shape the overall visual direction of the project.
+            I also worked directly on the HTML and CSS, focusing on layout, styling, responsiveness, and the overall user experience.
+          </p>
+        </section>
+
+        <section class="case-study-block">
+          <h3>Process Analysis</h3>
+          <p>
+            Our process started with research and visual planning. Since this website was for a real daycare, I wanted the design
+            to be grounded in the actual place and the people behind it. My style guide was inspired by the daycare itself,
+            the colors in the existing logo, and the input I received from my grandfather, his wife, and the daycare staff.
+            This helped me build a direction that felt authentic to the business instead of generic.
+          </p>
+          <p>
+            From there, I focused on creating a visual language that felt child-friendly without losing structure or clarity.
+            I wanted the site to feel approachable, soft, and welcoming, while still being clean and easy for parents to use.
+            This balance was important because the audience includes adults looking for reliable information as well as a brand
+            that represents a fun and caring space for children.
+          </p>
+          <p>
+            Once the visual direction was established, Manmeet and I moved into development. We built the site using HTML and CSS,
+            keeping in mind the lecture material from IAT 339, especially layout systems, hierarchy, navigation, and responsive design.
+            We also used outside references when needed to improve our code, refine interactions, and make the overall experience stronger.
+          </p>
+        </section>
+
+        <section class="case-study-block">
+          <h3>Visual Design Decisions</h3>
+          <p>
+            One part of the project that I especially liked was visually representing the daycare itself. Alongside using photos,
+            I created a stylized illustration of the actual daycare building in a more playful, cartoon-inspired way. I wanted this
+            to connect the real space to the friendly branding of the website and make the design feel more personal and memorable.
+          </p>
+          <p>
+            This design choice helped give the project more character and supported the daycare’s identity in a way that felt warm,
+            inviting, and visually engaging.
+          </p>
+
+          <div class="case-study-gallery two-column-gallery">
+            <figure class="case-study-figure case-study-figure-style">
+              <img src="img/daycare-real.jpg" alt="Photo of the real 5 Corners Daycare building">
+              <figcaption>Photo of the actual daycare space.</figcaption>
+            </figure>
+
+            <figure class="case-study-figure case-study-figure-style">
+              <img src="img/daycare-illustration.png" alt="Stylized illustration of 5 Corners Daycare">
+              <figcaption>My stylized illustration inspired by the real daycare building.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="case-study-block">
+          <h3>Responsiveness</h3>
+          <p>
+            A major part of this project was making sure the website worked well across different screen sizes.
+            We paid close attention to responsiveness so that the site would remain clear, functional, and visually balanced
+            on desktop, tablet, and mobile views.
+          </p>
+          <p>
+            This included adjusting layouts, spacing, image scaling, and text hierarchy to maintain readability and ease of use.
+            Since parents may access the website from different devices, this was an important part of the overall user experience.
+          </p>
+
+          <div class="case-study-gallery two-column-gallery ">
+            <figure class="case-study-figure">
+              <img src="img/daycare-desktop.jpg" alt="Desktop view of the 5 Corners Daycare website">
+              <figcaption>Desktop view of the homepage.</figcaption>
+            </figure>
+
+            <figure class="case-study-figure">
+              <img src="img/daycare-mobile.jpg" alt="Mobile view of the 5 Corners Daycare website">
+              <figcaption>Mobile view showing the responsive layout.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="case-study-block">
+          <h3>Interactions and Details</h3>
+          <p>
+            We also included smaller interaction details throughout the site, such as hover effects and subtle visual feedback,
+            to make the experience feel more polished and engaging. These details helped improve usability while giving the website
+            a more thoughtful and finished feel.
+          </p>
+          <p>
+            I plan to include additional screenshots that highlight these interactions more clearly, especially the hover states
+            and other small design touches that contributed to the final look and feel of the site.
+          </p>
+
+          <div class="case-study-gallery two-column-gallery">
+            <figure class="case-study-figure">
+              <img src="img/daycare-hover-1.jpg" alt="Hover interaction example from the website">
+              <figcaption>Example of interactive details before hover effect.</figcaption>
+            </figure>
+
+            <figure class="case-study-figure">
+              <img src="img/daycare-hover-2.jpg" alt="Additional website interaction detail">
+              <figcaption>Same interface detail with hover effect applied.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="case-study-block">
+          <h3>Reflection</h3>
+          <p>
+            This project helped me strengthen both my design thinking and front-end development skills.
+            It gave me experience designing for a real client context, collaborating closely with a teammate,
+            and building a website that needed to be both visually appealing and practical.
+          </p>
+          <p>
+            It also showed me how important it is to ground design decisions in the identity of the client and the needs
+            of the audience. Overall, this project reflects my interest in creating thoughtful digital experiences that are
+            both user-friendly and visually meaningful.
+          </p>
+        </section>
+      </article>
+
+      <!-- PAWVENTURE PLACEHOLDER -->
+      <article id="pawventure-project" class="project-case-study hidden-project">
+
+  <div class="case-study-header">
+    <h2>Pawventure</h2>
+    <p class="project-subheading">
+      IAT 167 – Digital Games: Genre, Structure, Programming and Play<br>
+      Instructor: Eric Yang
+    </p>
+  </div>
+
+  <div class="case-study-links">
+    <a class="intext-link" href="https://www.sfu.ca/siat/showcase/spring-2025-project-showcase/iat-167-pawventure.html" target="_blank">View SFU Showcase</a>
+    <span> | </span>
+    <a class="intext-link" href="https://www.youtube.com/watch?v=IewHsyKxt1g&t=15s" target="_blank">Watch Demo Video</a>
+  </div>
+
+  <!-- OVERVIEW -->
+  <section class="case-study-block">
+    <h3>Project Overview</h3>
+    <p>
+      Pawventure is a four-level 2D game developed using Java Processing. The game combines
+      platforming, action, and adventure mechanics, where players take control of different
+      animal characters including a rabbit, bee, bird, and frog. Each level introduces a new
+      environment, gameplay mechanic, and difficulty.
+    </p>
+    <p>
+      The story follows four animal friends working together to recover the “Treasure of Harmony”
+      and restore balance to their forest. One of the most important aspects of this project is
+      that <strong>all visual assets, including characters, backgrounds, and UI screens, were
+      hand-drawn by me</strong>, making the project highly personal and visually unique. 
+    </p>
+  </section>
+
+  <!-- ROLE -->
+  <section class="case-study-block">
+    <h3>My Role</h3>
+    <p>
+      This was an individual project where I was responsible for everything including concept
+      design, character design, animation, programming, and interaction design. I created all
+      artwork using Sketchpad and implemented the full game logic using Java Processing.
+    </p>
+  </section>
+
+  <!-- PROCESS ANALYSIS -->
+  <section class="case-study-block">
+    <h3>Process Analysis</h3>
+
+    <p>
+      My process started with defining a clear concept: creating a multi-level game where each
+      level feels different, both visually and mechanically. Instead of repeating the same gameplay,
+      I wanted each level to introduce a new way of interacting with the game.
+    </p>
+
+    <p>
+      I first designed the characters and environments by hand. I focused on making the visuals
+      cute, simple, and expressive so that they would clearly communicate actions like jumping,
+      flying, or taking damage. After that, I created frame-by-frame animations for characters
+      such as walking, flying, and jumping to make the game feel more alive.
+    </p>
+
+    <p>
+      Once the visual assets were ready, I moved into development. I structured the game using
+      object-oriented programming, creating separate classes for characters, enemies, items,
+      and levels. I used ArrayLists to dynamically manage objects like enemies and collectibles,
+      and PVectors to control movement and physics.
+    </p>
+
+    <p>
+      I also focused on difficulty progression. Each level introduces more complex mechanics,
+      moving from simple movement to multitasking, timing, and precision. This helped create
+      a sense of progression and challenge throughout the game. 
+    </p>
+
+  </section>
+
+  <!-- CHARACTER ANIMATION -->
+  <section class="case-study-block">
+    <h3>Character Animation</h3>
+    <p>
+      All character animations were created using frame-by-frame image sequences. For example,
+      the rabbit’s movement includes different frames for standing, jumping, and running.
+      These animations helped make the gameplay feel more responsive and visually engaging.
+    </p>
+
+    <div class="case-study-gallery">
+      <figure class="case-study-figure">
+        <img src="img/rabbit-animate.jpg" alt="Rabbit animation frames">
+        <figcaption>Frame-by-frame animation used for the rabbit character.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- VISUAL DESIGN -->
+  <section class="case-study-block">
+    <h3>Visual Design & Game Screens</h3>
+
+    <p>
+      Every visual element in the game was hand drawn, including level backgrounds,
+      instruction screens, and UI elements. I wanted each level to feel like a different
+      world while still keeping a consistent style across the game.
+    </p>
+
+    <p>
+      I also designed custom instruction screens for each level to clearly guide the player.
+      These screens match the theme of each level and help introduce new mechanics in a
+      simple and visual way.
+    </p>
+
+    <div class="case-study-gallery two-column-gallery">
+      <figure class="case-study-figure">
+        <img src="img/screens.jpg" alt="Level selection screens">
+        <figcaption>Level screens designed for each stage of the game.</figcaption>
+      </figure>
+
+      <figure class="case-study-figure">
+        <img src="img/screens-Copy.jpg" alt="Instruction screens">
+        <figcaption>Custom instruction screens for each level.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- GAMEPLAY DESIGN -->
+  <section class="case-study-block">
+    <h3>Gameplay & Mechanics</h3>
+
+    <p>
+      Each level focuses on a different gameplay style:
+    </p>
+
+    <ul>
+      <li><strong>Rabbit Run:</strong> Basic movement and jumping while collecting carrots</li>
+      <li><strong>Bee Blitz:</strong> Shooting mechanics combined with dodging enemies</li>
+      <li><strong>Bird Glide:</strong> Continuous movement with timing-based survival</li>
+      <li><strong>Frog Leap:</strong> Precision jumping with high difficulty</li>
+    </ul>
+
+    <p>
+      This structure allowed me to explore multiple game mechanics in one project while
+      keeping the experience engaging and varied.
+    </p>
+
+  </section>
+
+  <!-- TECHNICAL -->
+  <section class="case-study-block">
+    <h3>Technical Implementation</h3>
+
+    <p>
+      The game was built using object-oriented programming principles. I used inheritance
+      and polymorphism to organize shared behaviors between characters and items, which
+      made the code more scalable and easier to manage.
+    </p>
+
+    <p>
+      Motion and physics were handled using PVectors, allowing smooth and controlled
+      movement. I also implemented collision detection, health systems, and scoring
+      systems to support gameplay interactions.
+    </p>
+
+  </section>
+
+  <!-- REFLECTION -->
+  <section class="case-study-block">
+    <h3>Reflection</h3>
+
+    <p>
+      This project helped me improve both my programming and creative design skills.
+      It was my first time fully combining art and code into a complete interactive system.
+    </p>
+
+    <p>
+      One of the biggest challenges was balancing difficulty across levels while keeping
+      the game fun and playable. I learned how important iteration is when designing games,
+      especially when testing mechanics and player experience.
+    </p>
+
+    <p>
+      Overall, Pawventure reflects my ability to design, build, and visually develop an
+      entire interactive experience from scratch.
+    </p>
+
+  </section>
+
+</article>
+
+    </section>
+  </main>
+
+  <script>
+    function openProject(projectId) {
+      const allProjects = document.querySelectorAll('.project-case-study');
+
+      allProjects.forEach(function(project) {
+        project.classList.add('hidden-project');
+      });
+
+      const selectedProject = document.getElementById(projectId);
+      selectedProject.classList.remove('hidden-project');
+
+      selectedProject.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    }
+  </script>
+
+</body>
+</html>

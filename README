@@ -1,0 +1,17 @@
+# Style Guide – Hind Hammad
+
+## Overview
+This style guide includes my website’s core design elements such as color palette, typography, layout, and reusable components. It will guide to keep my design consistent across all pages.
+
+## Theme
+The overall theme is clean and sophisticated, using a soft color palette of beige, sage green, and dark green to create a calm and modern look.
+
+## References
+- Google Fonts (Playfair Display, Red Hat Text, Parisienne)
+- HTML & CSS References:
+    HTML <input type="reset"> https://www.w3schools.com/tags/att_input_type_reset.asp
+    HTML <form> name Attribute  https://www.w3schools.com/tags/att_form_name.asp
+    HTML Forms Tutorial (YouTube) https://www.youtube.com/watch?v=FoGDNx3INvU
+    HTML Tables https://www.w3schools.com/html/html_tables.asp
+    UTF Character References https://www.w3schools.com/charsets/ref_utf_arrows.asp
+-

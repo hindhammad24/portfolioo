@@ -1,0 +1,288 @@
+#interactive,
+#text,
+#combined,
+#components,
+#font,
+.citation {
+  display: block;
+}
+
+#components .element:nth-of-type(2) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+
+#components .element:first-of-type {
+  display: grid;
+  gap: 0.75rem;
+}
+
+#interactive .element,
+#text .element,
+#combined .element,
+#font .element {
+  display: block;
+}
+
+#combined .nav {
+  margin-top: 0.5rem;
+}
+
+.imagery-grid {
+  display: grid;
+  gap: 1rem;
+  align-items: start;
+  justify-items: start;
+}
+
+#font .element {
+  display: grid;
+  gap: 1rem;
+}
+
+#font .img-link {
+  margin-top: 0.5rem;
+}
+
+#font .actions {
+  margin-top: 0.2rem;
+}
+
+@media (min-width: 48.0625rem) {
+  .topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+
+  .topbar-inner h1 {
+    margin-bottom: 0;
+    flex: 1;
+  }
+
+  .topbar-inner .nav {
+    justify-content: flex-end;
+    flex: 1;
+  }
+
+  #font .element {
+    grid-template-columns: minmax(0, 1.2fr) minmax(16rem, 22rem);
+    column-gap: 2rem;
+    align-items: start;
+  }
+
+  #font .element h3,
+  #font .element .fc-heading,
+  #font .element .fc-body {
+    grid-column: 1;
+  }
+
+  #font .element .img-link {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    width: 100%;
+    align-self: start;
+  }
+
+  #font .element .actions {
+    grid-column: 1;
+  }
+
+  .imagery-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(14rem, 22rem);
+    column-gap: 2rem;
+  }
+
+  .imagery-grid h3 {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 64rem) {
+  #components .element:nth-of-type(2) {
+    grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  }
+}
+
+@media (max-width: 48rem) {
+  .topbar-inner {
+    display: block;
+  }
+
+  .topbar-inner .nav {
+    justify-content: flex-start;
+  }
+
+  #font .element {
+    grid-template-columns: 1fr;
+  }
+
+  .imagery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 30rem) {
+  #components .element:nth-of-type(2) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.contact-container {
+  width: min(92%, 60rem);
+  margin: 0 auto;
+  padding: 4rem 0;
+}
+
+.contact-intro {
+  margin-bottom: 2rem;
+}
+
+.contact-card {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.contact-item {
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background-color: var(--bg-card);
+  border: 0.0625rem solid var(--border);
+  box-shadow: var(--shadow-soft);
+}
+
+/* -------------------- */
+/* PROJECTS PAGE LAYOUT */
+/* -------------------- */
+
+.project-selection {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.project-preview-card {
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.project-preview-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.project-preview-content .button {
+  align-self: flex-start;
+}
+
+.two-column-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.contact-card {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* -------------------- */
+/* RESPONSIVE           */
+/* -------------------- */
+
+@media (max-width: 64rem) {
+  .project-selection {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 48rem) {
+  .project-preview-content {
+    padding: 1.2rem;
+  }
+
+  .two-column-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 30rem) {
+  .project-case-study {
+    padding: 1.2rem;
+    border-radius: 1.2rem;
+  }
+
+  .project-preview-card {
+    border-radius: 1.2rem;
+  }
+
+  .case-study-figure {
+    border-radius: 1rem;
+  }
+}
+
+main {
+  width: min(90%, 70rem);
+  margin: 0 auto;
+  padding: 3rem 0 4rem 0;
+}
+
+.home-intro {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 2rem;
+  align-items: center;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.home-photo {
+  margin: 0;
+}
+
+.home-bio {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.home-bio p {
+  max-width: 32rem;
+  margin: 0;
+}
+
+.career-section {
+  padding: 1.5rem 2rem;
+}
+
+@media (max-width: 50rem) {
+  .home-intro {
+    grid-template-columns: 1fr;
+  }
+
+  .home-photo {
+    max-width: 20rem;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+@media (min-width: 60rem) {
+  .home-title {
+    font-size: 2.6rem;
+  }
+}
